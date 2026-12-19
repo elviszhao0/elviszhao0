@@ -1,33 +1,33 @@
-### Hi, I'm Elvis Zhao
+### 你好，我是 Elvis Zhao
 
-**Head of Enterprise AI Agent Empowerment · Delivered `$3M+` AI Systems · Forward Deployed Engineer (FDE)**
+**企业级 AI 智能体对外赋能负责人 · 2000W+ 级大型 AI 项目操盘手 · FDE（前置部署工程师）**
 
-I lead enterprise-scale AI Agent transformation and external empowerment across smart manufacturing and modern enterprises—embedding end-to-end AI Agent systems directly into core business value streams rather than shipping isolated AI toys.
+我长期深耕智能制造与大型企业的 AI 智能体落地与对外赋能一线——坚持把端到端 AI 智能体深度嵌入企业主价值流，而不是做浮在表面的孤立小玩具。
 
-Alongside large-scale enterprise deployments, I build and open-source practical, AI-native software tools born from real-world FDE workflows and everyday business pain points.
+在推进大型企业级交付与对外赋能的过程中，我会持续把一线实战中用 AI 原生打造的实用软件、提效工具与工程方案脱敏开源，沉淀在这个主页上。
 
 ---
 
-### Featured Open-Source Projects
+### 代表开源项目
 
-| Project | What It Solves | Stack |
+| 项目 | 解决什么问题 | 技术栈 |
 | :--- | :--- | :--- |
-| **[WeTidy (微序)](https://github.com/elviszhao0/WeTidy)** | Local-first AI-assisted WeChat contact organizer, 3-second Moments tag grouping manager & business opportunity radar built for managing 5,000+ business contacts safely on Windows. | `Tauri 2` · `React 19` · `FastAPI` · `SQLite` · `LLM` |
+| **[微序 WeTidy](https://github.com/elviszhao0/WeTidy)** | 本地优先的微信人脉智能整理、朋友圈 3 秒精准分组与商机洞察桌面助手，专为管理 5,000+ 商务人脉打造（Windows 离线安装，零默认外发）。 | `Tauri 2` · `React 19` · `FastAPI` · `SQLite` · `大模型` |
 
-> *More practical FDE utilities, enterprise Agent engineering harnesses, and field-tested toolkits are continuously extracted and open-sourced here.*
-
----
-
-### Core Focus & Principles
-
-- **Value-Stream First**: Efficiency is a byproduct; real enterprise ROI comes from embedding end-to-end AI Agents directly into core operational workflows.
-- **Rules Over Manual Patching**: Build deterministic guardrails, citation verification, and rollback mechanisms around probabilistic models so business leaders can trust them in production.
-- **Local-First & Privacy-Aware**: Sensitive business data should stay under the user's control by default, with opt-in local models or encrypted BYOK cloud inference.
-- **Builder Mindset**: Stay close to real enterprise frontlines—turning recurring friction into clean, reusable open-source tools.
+> *更多源自企业 AI 赋能一线与 FDE 实战的开源工具、工程脚手架与方法论将在此持续更新。*
 
 ---
 
-### Let's Connect
+### 核心聚焦与实战信条
 
-- Explore or leave feedback on any project via **[GitHub Discussions](https://github.com/elviszhao0/WeTidy/discussions)** & **Issues**
-- Reach out for enterprise AI Agent empowerment, FDE engineering exchange, or open-source collaboration: `zhaoliang1092@gmail.com`
+- **主价值流优先**：效率只是结果，真正的企业级 ROI 来自把端到端智能体直接嵌入核心业务主链路。
+- **规则驱动而非人工救火**：围绕概率型大模型构建确定性护栏、原文引文核验与一键回滚机制，让业务与管理者敢在生产环境放心使用。
+- **本地优先与数据主权**：核心商务与企业数据默认留在用户本机掌控之中，按需开启本地私有大模型或本机加密的自带 API Key。
+- **一线 Builder 思维**：贴近真实业务痛点，把高频重复的摩擦直接打磨成干净、好用的开源产品。
+
+---
+
+### 交流与合作
+
+- 产品反馈、功能建议与玩法交流欢迎前往 **[GitHub Discussions](https://github.com/elviszhao0/WeTidy/discussions)** 或提交 **Issue**
+- 企业级 AI 智能体对外赋能、FDE 工程实战交流或开源合作：`zhaoliang1092@gmail.com`
